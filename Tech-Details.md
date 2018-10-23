@@ -7,4 +7,5 @@
 * [Google Cloud](https://cloud.google.com/)
 * [React](https://reactjs.org/)
 * [Node](http://nodejs.org)
+* [Jest](https://jestjs.io/docs/en/getting-started.html)
 ***
