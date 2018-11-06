@@ -1,5 +1,8 @@
 ## API DOCUMENTATION
 
+Postman Team:  
+API's have been tested locally with the online database in Postman - [view our Postman collection](https://rails-students.postman.co/collections/5786504-975fa2f8-805b-4d3b-91af-eb28ee295465?workspace=2cecddf5-578c-4351-8865-62d25489a70d)
+
 Table of Contents: 
 1. [General Notes](#general-notes)
 2. [Client Side Notes](#how-to-handle-response-on-client-side)
