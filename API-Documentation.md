@@ -11,6 +11,7 @@ Table of Contents:
 5. [Create Class](#create-class)
 6. [Request Class](#request-class-permission)
 7. [Approve Class](#approve-class-permission)
+8. [Get User Profile](#get-user-profile)
 
 
 ### General Notes
@@ -199,4 +200,62 @@ The `uid` field should be the instructor's UID.
   "studentEmail": "student@email.com",
   "uid": "XCRZgzLysNOaI9pN8neyU5AQxiT2"
 }
+```
+---
+
+### Get User Profile
+
+Use this to get the overview data for a user when the user is logged in.
+
+**API:** https://us-central1-rails-students.cloudfunctions.net/getprofile
+
+**Expected Request:** 
+```
+{
+  "uid": "users=uid=alkdfja",
+  "idToken": "lakfsjlkafjsdlakfjsd" -- https://firebase.google.com/docs/auth/admin/verify-id-tokens#retrieve_id_tokens_on_clients
+}
+```
+
+**Expected Response:**
+```
+    {
+        "message" : "User profile found",
+        "userData" : {
+            "displayName": "Full Name",
+            "email": "fullname@email.com",
+            "type": "student", -- student or teacher
+            "universities": {
+                "CUNY City College" : {
+                    "classUid1" : {
+                        "name": "CSC 59939 (L)",
+                        "description" : "Topics In Software Engineering",
+                        "instructorName" : "Teacher Name",
+                        "meetingTimes" : {
+                            "from": "18:30",
+                            "to": "21:00"
+                        },
+                        "meetingDays" : {
+                            "Monday": false,
+                            "Tuesday": false,
+                            "Wednesday": true,
+                            "Thursday": false,
+                            "Friday": false,
+                            "Saturday": false,
+                            "Sunday": false,
+                        },
+                        "events" : {
+                            "eventUid" : {
+                                "postedDate" : "2018-11-06T23:37:04.888Z",
+                                "dueDate" : "2018-12-06T23:37:04.888Z",
+                                "title" : "First Release",
+                                "description" : "asdfkaljsdfas",
+                                "priority" : 2,  -- 0 = low, 1 = normal, 2 = high
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
 ```
