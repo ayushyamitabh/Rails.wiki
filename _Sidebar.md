@@ -11,5 +11,5 @@
 * [Code Review Procedures](https://github.com/CSC59939/Rails/wiki/Code-Review-Procedure)
 
 # Deployment
-* [How to test deployment without change master branch?](https://github.com/CSC59939/Rails/wiki/How-to-test-deployment-without-change-master-branch%3F)
+* [How to test deployment without changing master branch?](https://github.com/CSC59939/Rails/wiki/How-to-test-deployment-without-change-master-branch%3F)
 ***
