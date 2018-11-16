@@ -7,7 +7,7 @@ Table of Contents:
 1. [General Notes](#general-notes)
 2. [Client Side Notes](#how-to-handle-response-on-client-side)
 3. [Sign Up](#sign-up)
-4. [Get Classes](#get-class)
+4. [Get Classes](#get-classes)
 5. [Join Class](#join-class)
 6. [Create Class](#create-class)
 7. [Request Class](#request-class-permission)
