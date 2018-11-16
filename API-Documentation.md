@@ -7,11 +7,12 @@ Table of Contents:
 1. [General Notes](#general-notes)
 2. [Client Side Notes](#how-to-handle-response-on-client-side)
 3. [Sign Up](#sign-up)
-4. [Join Class](#join-class)
-5. [Create Class](#create-class)
-6. [Request Class](#request-class-permission)
-7. [Approve Class](#approve-class-permission)
-8. [Get User Profile](#get-user-profile)
+4. [Get Class](#get-class)
+5. [Join Class](#join-class)
+6. [Create Class](#create-class)
+7. [Request Class](#request-class-permission)
+8. [Approve Class](#approve-class-permission)
+9. [Get User Profile](#get-user-profile)
 
 
 ### General Notes
