@@ -2,15 +2,16 @@
 API's have been tested locally with the online database in Postman - [view our Postman collection](https://rails-students.postman.co/collections/5786504-975fa2f8-805b-4d3b-91af-eb28ee295465?workspace=2cecddf5-578c-4351-8865-62d25489a70d)
 
 ## Table of Contents: 
-1. [General Notes](#general-notes)
-2. [Client Side Notes](#how-to-handle-response-on-client-side)
-3. [Sign Up](#sign-up)
-4. [Get Classes](#get-classes)
-5. [Join Class](#join-class)
-6. [Create Class](#create-class)
-7. [Request Class](#request-class-permission)
-8. [Approve Class](#approve-class-permission)
-9. [Get User Profile](#get-user-profile)
+1. [Response Codes](#response-codes)
+2. [General Notes](#general-notes)
+3. [Client Side Notes](#how-to-handle-response-on-client-side)
+4. [Sign Up](#sign-up)
+5. [Get Classes](#get-classes)
+6. [Join Class](#join-class)
+7. [Create Class](#create-class)
+8. [Request Class](#request-class-permission)
+9. [Approve Class](#approve-class-permission)
+10. [Get User Profile](#get-user-profile)
 
 ### Response Codes
 
@@ -50,9 +51,6 @@ Response codes follow [HTTP response status codes as specified by Mozilla](https
 1. All responses from the API will have a `message` value - this should be shown as the notification if needed
 2. All data should be sent in the body of the request
 3. All request should use the POST method
-4. Error Codes:  
-   a. `400` - Error - may have `error` value
-   b. `200` - Success
 
 ### How to handle response on client side
 
