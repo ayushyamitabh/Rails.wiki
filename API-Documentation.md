@@ -1,9 +1,7 @@
-## API DOCUMENTATION
-
-Postman Team:  
+### Postman Team:  
 API's have been tested locally with the online database in Postman - [view our Postman collection](https://rails-students.postman.co/collections/5786504-975fa2f8-805b-4d3b-91af-eb28ee295465?workspace=2cecddf5-578c-4351-8865-62d25489a70d)
 
-Table of Contents: 
+## Table of Contents: 
 1. [General Notes](#general-notes)
 2. [Client Side Notes](#how-to-handle-response-on-client-side)
 3. [Sign Up](#sign-up)
@@ -14,6 +12,38 @@ Table of Contents:
 8. [Approve Class](#approve-class-permission)
 9. [Get User Profile](#get-user-profile)
 
+### Response Codes
+
+Response codes follow [HTTP response status codes as specified by Mozilla](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+
+1. `200`  -- Success
+
+2. `202` -- Success, no data was changed
+
+3.  `400` -- Request data was missing something, or ill-formatted
+
+4. `401` -- User could not be authorized (relates to sending and decoding `idToken`)
+
+5. `403` -- User is _student_ when expected type is _teacher_
+
+6. `404` -- Data not found - can be class, or user data, etc from database
+
+7. `406` -- Found error in case like:
+```js
+.then((someData) => {
+		// everything went ok
+})
+.catch((err) => {
+	// found error, will return object like:
+		err.whereInApi = 'HandlerName/functionName';
+		let returnData = {
+			message: 'Something went wrong',
+			error: err
+		};
+})
+```  
+
+8. `409` -- Data manipulation failed or process failed half way through, for example: in _signup API_, if fetching user fails after having created user
 
 ### General Notes
 
