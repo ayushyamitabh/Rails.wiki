@@ -9,5 +9,6 @@
 
 # Code Review
 * [Code Review Procedures](https://github.com/CSC59939/Rails/wiki/Code-Review-Procedure)
+* [Code Review Guidelines](https://github.com/CSC59939/Rails/wiki/Code-Review-Guidelines)
 
 ***
