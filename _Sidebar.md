@@ -11,4 +11,6 @@
 * [Code Review Procedures](https://github.com/CSC59939/Rails/wiki/Code-Review-Procedure)
 * [Code Review Guidelines](https://github.com/CSC59939/Rails/wiki/Code-Review-Guidelines)
 
+# CI/CD
+* [Rule of Deployment](https://github.com/CSC59939/Rails/wiki/Rule-of-Deployment)
 ***
