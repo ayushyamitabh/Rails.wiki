@@ -1,5 +1,5 @@
 # Work assign
-Every pull request should correspond to a job in GitHub project. If you need to fix bug or make a patch, add a new job to project and assign yourself or other to it. `This is import since we need to be clear how PR is assign and created`.
+Every pull request should correspond to a TODO in GitHub project. If you need to fix bug or make a patch, add a new TODO to project and assign yourself or other to it. `This is import since we need to be clear how PR is assign and created`.
 
 # When posting a code review
 
