@@ -29,7 +29,7 @@ If you really need a big change to your code, make a new branch, do your work in
 
 For example:
 1. Dashboard-branch, need to refactor event card and notification.
-2. create new branch called refactor-event-card and refactor-notification. Using `checkout -b new-branch old-branch' will create a new-branch under the old-branch.
+2. create new branch called refactor-event-card and refactor-notification. Use `checkout -b new-branch old-branch` to create a new-branch under the old-branch.
 3. Create a pull request to old branch.
 
 ## Use GitHub code review feature
