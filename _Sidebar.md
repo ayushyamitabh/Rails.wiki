@@ -15,3 +15,5 @@
 # CI/CD
 * [Rule of Deployment](https://github.com/CSC59939/Rails/wiki/Rule-of-Deployment)
 ***
+# UnitTest
+* [Test Instruction](https://github.com/CSC59939/Rails/wiki/Test-Instruction)
