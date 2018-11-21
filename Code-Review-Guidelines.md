@@ -8,9 +8,6 @@ I would suggest you also @hetobias for code review, he is the one should always 
 @khelif96 and @3ayushyamitabh can help you improve your code quality.
 @LiuYuHao can give you suggestion on how to do testing.
 
-## State how much hours you spent.
-This will help track to track your work.
-
 # Preparing your code for review
 
 ## Make your code easy to review
@@ -22,6 +19,12 @@ In addition, if you make a new API, or a complex function, please include a exam
 
 ## Read your diff before you send it out for review
 Before submitting for review, you should review your own diff for errors. Try to do this through the eyes of someone who has never seen the code before. Look for any decisions that may cause confusion and may need preemptive explanation. If you feel the code is too confusing, you may want to further refine your code before sending it out for review. Catching these issues early will save both you and the reviewers time.
+
+## These things should be in your first comment
+- How much hours you spent
+- What is changed and why
+- How this affect exiting code
+- TODO list (if you have)
 
 # During a Code Review
 ## Avoid major changes during code review
