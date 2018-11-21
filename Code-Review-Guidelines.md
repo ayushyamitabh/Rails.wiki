@@ -20,10 +20,10 @@ In addition, if you make a new API, or a complex function, please include a exam
 ## Read your diff before you send it out for review
 Before submitting for review, you should review your own diff for errors. Try to do this through the eyes of someone who has never seen the code before. Look for any decisions that may cause confusion and may need preemptive explanation. If you feel the code is too confusing, you may want to further refine your code before sending it out for review. Catching these issues early will save both you and the reviewers time.
 
-## These things should be in your first comment
-- How much hours you spent
+## These things should be included in your PR
+- How many hours spent
 - What is changed and why
-- How this affect exiting code
+- How this affect existing code
 - TODO list (if you have)
 
 # During a Code Review
