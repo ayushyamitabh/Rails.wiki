@@ -1,5 +1,5 @@
 # Welcome to the Rails wiki!
-## Rails
+## [Rails](https://rails-students.firebaseapp.com/)
 
 #### About  
 _Rails_ is a platform for teachers and students. Rails will help organize all events in a class. From
