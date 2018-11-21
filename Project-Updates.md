@@ -1,0 +1,43 @@
+# Project Updates
+
+### November 19, 2018
+[Password Strength Indicator](https://github.com/CSC59939/Rails/pull/77)  
+[Documentation](https://github.com/CSC59939/Rails/blob/master/website/src/views/Signup/README.md)
+- Added password strength indicator feature with color as indicators
+- Added error handling for singing up with bad passwords
+
+### November 18, 2018
+[Major UI Additions, Changes & Fixes](https://github.com/CSC59939/Rails/pull/73)  
+[Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/JoinClass) _-still needs profile page doc_
+- Redone create class functionality 
+- Improved UI for profile page
+- Improved UI for Join class and added better error handling
+
+### November 16, 2018
+[Context Aware Icons](https://github.com/CSC59939/Rails/pull/72)  
+[Documentation] -_still needs to be added_
+- Adds support for icons based on the account type
+- Added mocks to demonstrate testing components which utilize firebase functions and injection our own methods so we can bypass those requests and avoid having to initialize the firebase app in each test.
+
+### November 14, 2018
+[Dashboard Refractor](https://github.com/CSC59939/Rails/pull/58)
+- Bring dashboard component into dashboard router
+
+### November 7, 2018
+[Join Class](https://github.com/CSC59939/Rails/pull/56)  
+[Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/JoinClass)
+- added Join class feature
+
+### November 7, 2018
+[Redirect Fix](https://github.com/CSC59939/Rails/pull/57)
+- Redirect profile, and signup fix
+
+### October 24, 2018
+[Signup Screen](https://github.com/CSC59939/Rails/pull/20)  
+[Documentation](https://github.com/CSC59939/Rails/blob/master/website/src/views/Signup/README.md)
+- Added sign up functionality for student and teacher accounts
+
+
+
+
+
