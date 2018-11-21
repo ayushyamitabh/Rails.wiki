@@ -1,3 +1,8 @@
+### November 21, 2018
+[Forget Password](https://github.com/CSC59939/Rails/pull/81)  
+[Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/Signin)
+- Added forgot password button to sign-in screen.
+
 ### November 19, 2018
 [Password Strength Indicator](https://github.com/CSC59939/Rails/pull/77)  
 [Documentation](https://github.com/CSC59939/Rails/blob/master/website/src/views/Signup/README.md)
