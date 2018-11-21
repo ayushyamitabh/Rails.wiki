@@ -7,7 +7,7 @@
 
 # Getting to work!
 * [Getting Started](https://github.com/CSC59939/Rails/wiki/Getting-Started)
-* [Coding Guidelines](https://github.com/CSC59939/Rails/wiki/Coding-Guidlines)
+* [Coding Guidelines](https://github.com/CSC59939/Rails/wiki/Coding-Guidelines)
 
 # Code Review
 * [Code Review Procedures](https://github.com/CSC59939/Rails/wiki/Code-Review-Procedure)
