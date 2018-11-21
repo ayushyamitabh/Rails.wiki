@@ -9,7 +9,7 @@ To make development easier please install an eslint and stylelint extension into
 ## Components
 We prefer to use `PureComponent`'s instead of normal `Component`'s.
 
-## Created Components and Exports
+## Creating Components and Exports
 All Frontend components live within the `/website` folder
 We utilize the following folder structure to organize the frontend folders of our project
 ```
@@ -45,7 +45,27 @@ src-|
     |- base-files
 ```
 The index.js in each subdirectory imports all the components that belong to that directory and exports them.
-This allows us to import multiple components using one liners when we need them eg. `import { Component1, Component2 } from '../components';`
+
+## Importing Files and Components
+**DO:**  import multiple components from their base directory eg. `import { Component1, Component2 } from '../components';`
+
+**DO:**  If importing multiple components it is OK to place them on seperate lines
+ eg. 
+```
+import { 
+Component1,
+Component2
+ } from '../components';
+```
+
+**Don't** import components from their folder eg. `import { Component1 } from '../components/Component1';`
+
+**Don't** have several imports to get multiple components from the same source eg.
+ ```
+import { Component1 } from '../components';
+import { Component2 } from '../components';
+```
+
 
 ## ProtectedRoutes
 We use ReactRouter v4 for this project so naturally for routes we use the `<Route/>` Component
