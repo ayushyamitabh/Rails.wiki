@@ -66,6 +66,8 @@ import { Component1 } from '../components';
 import { Component2 } from '../components';
 ```
 
+## Tests
+You should write tests for every component or view your create at the bare minimum you should write snapshot tests. Refer to the testing doc
 
 ## ProtectedRoutes
 We use ReactRouter v4 for this project so naturally for routes we use the `<Route/>` Component
