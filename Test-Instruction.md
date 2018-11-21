@@ -33,12 +33,12 @@
 if the page DashboardHeader contains the className Header, test passed.
 
 # Router Test
--This test verifies the path(link) and the component
--Requirement: Mount from Enzyme (since we need the whole DOM) <br />
+- This test verifies the path(link) and the component
+- Requirement: Mount from Enzyme (since we need the whole DOM) <br />
               import { MemoryRouter } from 'react-router'; <br />
               Mock BrowserRouter, it conflicts with MemoryRouter, by creating a __Mock__ folder (automated detected by Jest), creates a react-router-dom (where the BrowserRouter coming from), and set the BrowserRouter to other things such as a div. 
--MemoryRouter is a router for remembering the history. <br />
--Format:  <br />
+- MemoryRouter is a router for remembering the history. <br />
+- Format:  <br />
 it('/ path should redirect to Home', () => {
     const wrapper = mount(
       <MemoryRouter initialEntries={['/']}(>)
@@ -48,4 +48,4 @@ it('/ path should redirect to Home', () => {
     expect(wrapper.find(Home)).toHaveLength(1);
     expect(wrapper.find(NotFound)).toHaveLength(0);
   });
--Explaination: We mount with MemoryRouter since MemoryRouter had a props called initialEntries, it customs the initial path.
+- Explaination: We mount with MemoryRouter since MemoryRouter had a props called initialEntries, it customs the initial path. The find method return the node that based on the arugment. The toHaveLength check the amount of stuff, which in ths case it considers as true(1) and false(0)
