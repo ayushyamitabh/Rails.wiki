@@ -1,5 +1,3 @@
-# Project Updates
-
 ### November 19, 2018
 [Password Strength Indicator](https://github.com/CSC59939/Rails/pull/77)  
 [Documentation](https://github.com/CSC59939/Rails/blob/master/website/src/views/Signup/README.md)
