@@ -7,16 +7,16 @@
 - https://jestjs.io/docs/en/getting-started.html
 
 # Snapshot
-- Prequirement: 
+- Requirement: 
      Import renderer from 'react-test-renderer';
      Import {page} from "page location";
 - For UI Testing
-- The way snapshot testing works: it will creates a snapshot file when the test cases run for the first time. It takes a “snapshot” or a saved state of the code. Later when the test cases are running again, Jest will compare the snapshot file to the objects and classes to determine whether the test cases will pass or not.
+- The way snapshot testing works: it will create a snapshot file when the test cases run for the first time. It takes a “snapshot” or a saved state of the code. Later when the test cases are running again, Jest will compare the snapshot file to the objects and classes to determine whether the test cases will pass or not.
 - Format: renderer.create(<page / (>) props=".."(if page had) ).toJSON().toMatchSnapshot();
 
 # Enzyme
-- Enzyme provide different type of renders which help us to have better unitTest, since they have different methods to access nodes of the page tree. Therefore, the test becomes narrowed. 
-- Prequirement:
+- Enzyme provides the different type of renders which help us to have better unitTest since they have different methods to access nodes of the page tree. Therefore, the test becomes narrowed. 
+- Requirement:
      Install: npm i --save-dev enzyme (the package) <br />
               npm i --save-dev enzyme-adapter-react-16 (adapter between react and enzyme)<br />
      Improt: Import {shallow, configure, render, mount} from 'Enzyme'<br />
@@ -32,5 +32,20 @@
 -- format: it('should have a class name called Header', () => { expect(shallow(<DashboardHeader />).exists('.Header')).toBe(true)}); <br/>
 if the page DashboardHeader contains the className Header, test passed.
 
-
-     
+# Router Test
+-This test verifies the path(link) and the component
+-Requirement: Mount from Enzyme (since we need the whole DOM) <br />
+              import { MemoryRouter } from 'react-router'; <br />
+              Mock BrowserRouter, it conflicts with MemoryRouter, by creating a __Mock__ folder (automated detected by Jest), creates a react-router-dom (where the BrowserRouter coming from), and set the BrowserRouter to other things such as a div. 
+-MemoryRouter is a router for remembering the history. <br />
+-Format:  <br />
+it('/ path should redirect to Home', () => {
+    const wrapper = mount(
+      <MemoryRouter initialEntries={['/']}(>)
+        <App /(>)
+      </MemoryRouter(>)
+    );
+    expect(wrapper.find(Home)).toHaveLength(1);
+    expect(wrapper.find(NotFound)).toHaveLength(0);
+  });
+-Explaination: We mount with MemoryRouter since MemoryRouter had a props called initialEntries, it customs the initial path.
