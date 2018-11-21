@@ -1,6 +1,6 @@
 # Welcome to the Rails wiki!
 ## [Rails](https://rails-students.firebaseapp.com/)
-
+## [Update History](https://github.com/CSC59939/Rails/wiki/Project-Updates)
 #### About  
 _Rails_ is a platform for teachers and students. Rails will help organize all events in a class. From
 helping set due dates and reminders to providing a discussion forum for events in a class.
