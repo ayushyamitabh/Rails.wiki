@@ -31,7 +31,6 @@
 [Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/JoinClass)
 - added Join class feature
 
-### November 7, 2018
 [Redirect Fix](https://github.com/CSC59939/Rails/pull/57)
 - Redirect profile, and signup fix
 
