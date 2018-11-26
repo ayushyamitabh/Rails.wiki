@@ -31,7 +31,7 @@
 - If you don't know where to begin, begin with debug method, where it rendered the page and you can console.log it and to see the difference between mount and shallow.
 - A exmaple: Exists Method <br />
 -- format: it('should have a class name called Header', () => { expect(shallow(<DashboardHeader />).exists('.Header')).toBe(true)}); <br/>
-if the page DashboardHeader contains the className Header, test passed.
+if the page DashboardHeader contains the className Header, test passed. This seems not useful, but when it combine with find method, it can check the class for individual class.
 
 # Router Test
 - This test verifies the path(link) and the component
