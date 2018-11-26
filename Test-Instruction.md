@@ -28,6 +28,7 @@
                Render: calls render function but only render children component. <br />
 - There are a lot of methods https://airbnb.io/enzyme/docs/api <br />
 --Note: use toBe(true), Jest, instead of any checking statements the example of link displays.
+- If you don't know where to begin, begin with debug method, where it rendered the page and you can console.log it and to see the difference between mount and shallow.
 - A exmaple: Exists Method <br />
 -- format: it('should have a class name called Header', () => { expect(shallow(<DashboardHeader />).exists('.Header')).toBe(true)}); <br/>
 if the page DashboardHeader contains the className Header, test passed.
