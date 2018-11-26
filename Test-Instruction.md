@@ -37,7 +37,7 @@ if the page DashboardHeader contains the className Header, test passed. This see
 - This test verifies the path(link) and the component
 - Requirement: Mount from Enzyme (since we need the whole DOM) <br />
               import { MemoryRouter } from 'react-router'; <br />
-              Mock BrowserRouter, it conflicts with MemoryRouter, by creating a __Mock__ folder (automated detected by Jest), creates a react-router-dom (where the BrowserRouter coming from), and set the BrowserRouter to other things such as a div. 
+              Mock BrowserRouter, it conflicts with MemoryRouter, by creating a ____Mock____ folder (automated detected by Jest), creates a react-router-dom (where the BrowserRouter coming from), and set the BrowserRouter to other things such as a div. 
 - MemoryRouter is a router for remembering the history. <br />
 - Format:  <br />
 it('/ path should redirect to Home', () => {
