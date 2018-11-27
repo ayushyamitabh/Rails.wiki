@@ -26,6 +26,7 @@ Before submitting for review, you should review your own diff for errors. Try to
 - How this affect existing code
 - TODO list (if you have)
 - If you see merge conflicts may happen, state it! And post a review/comment to the related pull request.
+- __Don't forgot add label to your PR__.
 
 # During a Code Review
 ## Avoid major changes during code review
