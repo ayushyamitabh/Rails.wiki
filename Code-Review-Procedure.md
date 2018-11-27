@@ -12,5 +12,4 @@ Use [issue](https://github.com/CSC59939/Rails/issues) to report bugs and use [pu
 ### Pull request rules
 1.  You have to label your pull request with either `Critical` or `Normal` tag: `Normal` means it needs to be approved by 1 or more other reviewer before you can get merged. `Critical` means it needs to be approved by 2 or more other reviewers before it can get merged.
 2. When you merge your pull request, please do a `squash and merge` instead of a normal merge.
-
----
+3. Please review our [Code Review Guidelines](https://github.com/CSC59939/Rails/wiki/Code-Review-Guidelines) to make your code easier to review. Also make sure you correctly states your PR.
