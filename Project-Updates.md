@@ -1,3 +1,11 @@
+### November 30, 2018
+[JoinClass Page Test](https://github.com/CSC59939/Rails/pull/94)  
+[Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/JoinClass)
+* Join-class-label name should not be changed
+* Title tag should exists
+* Join-card should exists
+* Join-class-table should within the join-card
+
 ### November 21, 2018
 [Forget Password](https://github.com/CSC59939/Rails/pull/81)  
 [Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/Signin)
