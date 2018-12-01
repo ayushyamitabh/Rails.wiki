@@ -15,6 +15,7 @@
 
 # CI/CD
 * [Rule of Deployment](https://github.com/CSC59939/Rails/wiki/Rule-of-Deployment)
+* [Web API Performance Monitoring](https://github.com/CSC59939/Rails/wiki/Web-API-Performance-Monitoring)
 ***
 # UnitTest
 * [Test Instruction](https://github.com/CSC59939/Rails/wiki/Test-Instruction)
