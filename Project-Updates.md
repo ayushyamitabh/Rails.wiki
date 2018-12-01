@@ -6,6 +6,10 @@
 * Join-card should exists
 * Join-class-table should within the join-card
 
+### November 29, 2018
+[Add Enzyme Testing For Sign-in Page](https://github.com/CSC59939/Rails/pull/88)
+* add test cases for sign in page, ensure there is a sign-in card, a forgot password modal and a forgot password hint.
+
 ### November 21, 2018
 [Forget Password](https://github.com/CSC59939/Rails/pull/81)  
 [Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/Signin)
@@ -46,7 +50,6 @@
 [Signup Screen](https://github.com/CSC59939/Rails/pull/20)  
 [Documentation](https://github.com/CSC59939/Rails/blob/master/website/src/views/Signup/README.md)
 - Added sign up functionality for student and teacher accounts
-
 
 
 
