@@ -12,6 +12,9 @@ API's have been tested locally with the online database in Postman - [view our P
 8. [Request Class](#request-class-permission)
 9. [Approve Class](#approve-class-permission)
 10. [Get User Profile](#get-user-profile)
+11. [Create Event](#create-event)
+12. [Edit Event](#edit-event)
+13. [Get Event Detail](#get-event-details)
 
 ### Response Codes
 
@@ -105,7 +108,8 @@ Use to get classes for a certain university
 
 ```json
 {
-  "universityName": "CUNY City College"
+  "universityName": "CUNY City College",
+  "userEmail": "user@email.com"
 }
 ```
 
@@ -288,3 +292,54 @@ Use this to get the overview data for a user when the user is logged in.
         }
     }
 ```
+----  
+### Create Event  
+**API:** https://us-central1-rails-students.cloudfunctions.net/createevent  
+**Expected Request:**  
+```json
+{
+	"university": "CUNY City College",
+	"classUid": "-LRsKoLsK3AAh8ixYSQm",
+	"uid": "JhaI6ZCZpBO1DwnEZFfwDvCqdvl2",
+	"eventData" : {
+		"allowDiscussion" : "false",
+		"allowSubmission": "false",
+		"description": "Testin Create Event",
+		"dueDate": "2018-12-06T23:37:04.888Z",
+		"postedDate": "2018-12-06T23:37:04.888Z",
+		"priority": 1,
+		"title": "Just testingggggg"
+	}
+}
+```  
+----  
+### Edit Event  
+**API:** https://us-central1-rails-students.cloudfunctions.net/editevent  
+**Expected Request:**  
+```json
+{
+	"eventUid": "-LSfaf5N7jm0D1Qvg1aV",
+	"classUid": "-LRsKoLsK3AAh8ixYSQm",
+	"uid": "JhaI6ZCZpBO1DwnEZFfwDvCqdvl2",
+	"eventData": {
+            "allowDiscussion" : "false",
+            "allowSubmission" : "false",
+            "description" : "Testin Create Event",
+            "dueDate" : "2018-12-06T23:37:04.888Z",
+            "postedDate" : "2018-12-06T23:37:04.888Z",
+            "priority" : 1,
+            "title" : "TESTING CHANGE"
+	}
+}
+```  
+----  
+### Get Event Details
+**API:** https://us-central1-rails-students.cloudfunctions.net/geteventdetails  
+**Expected Request:**  
+```json
+{
+	"uid": "JhaI6ZCZpBO1DwnEZFfwDvCqdvl2",
+	"eventUid": "eventUID1",
+	"classUid": "-LRsKoLsK3AAh8ixYSQm"
+}
+```  
