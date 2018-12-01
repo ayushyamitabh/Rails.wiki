@@ -1,4 +1,4 @@
 # Use Firebase for API Performance Monitoring
-Most of our API are complemented with firebase cloud functions. Therefore, we will be able to use firebase for API performance monitoring.
-You can go to out firebase project and click on the cloud function section, or click [here](https://console.firebase.google.com/u/1/project/rails-students/functions/health?range=last-24h), to open cloud function dashboard. Then you will be able to select the function you want the check the performance, includes: error, Invocations/second, Latency, Memory and Outbound networking.
-A email alert will be sent if a cloud function error happened.
+- Most of our API are complemented with firebase cloud functions. Therefore, we will be able to use firebase for API performance monitoring.
+- You can go to out firebase project and click on the cloud function section, or click [here](https://console.firebase.google.com/u/1/project/rails-students/functions/health?range=last-24h), to open cloud function dashboard. Then you will be able to select the function you want the check the performance, includes: error, Invocations/second, Latency, Memory and Outbound networking.
+- A email alert will be sent if a cloud function error happened.
