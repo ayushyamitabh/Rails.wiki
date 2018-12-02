@@ -15,6 +15,8 @@ API's have been tested locally with the online database in Postman - [view our P
 11. [Create Event](#create-event)
 12. [Edit Event](#edit-event)
 13. [Get Event Detail](#get-event-details)
+14. [Edit Class](#edit-class)
+15. [Get Class Details](#get-class-details)
 
 ### Response Codes
 
@@ -342,4 +344,43 @@ Use this to get the overview data for a user when the user is logged in.
 	"eventUid": "eventUID1",
 	"classUid": "-LRsKoLsK3AAh8ixYSQm"
 }
-```  
+```
+----
+### Edit Class
+**API:** https://us-central1-rails-students.cloudfunctions.net/editclass  
+**Expected Request:**
+```json
+{
+	"university": "CUNY City College",
+	"classUid": "-LRsKoLsK3AAh8ixYSQm",
+	"uid": "JhaI6ZCZpBO1DwnEZFfwDvCqdvl2",
+	"classData": {
+		"approvedEmails" : ["student@email.com"],
+		"description": "Topics in Software Engineering",
+		"meetingDays": {
+			"Friday": "true",
+			"Monday": "false",
+			"Saturday": "false",
+			"Thursday": "false",
+			"Tuesday": "false",
+			"Wednesday": "true"
+		},
+		"meetingTimes": {
+			"from": "18:30",
+			"to": "21:00"
+		},
+		"name": "CSC 59939",
+		"pendingEmails": ["bob@bobs.com"]
+	}
+}
+```
+----
+### Get Class Details
+**API:** https://us-central1-rails-students.cloudfunctions.net/getclassdetails    
+**Expected Request:**
+```json
+{
+	"university": "CUNY City College",
+	"classUid": "-LSW4JxPDBTsfzF5xf_D",
+	"uid": "1kgD5qD6GLXCbvY4aGvqckQEJe02"
+}
