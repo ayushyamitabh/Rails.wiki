@@ -5,7 +5,7 @@ Every pull request should correspond to a TODO in GitHub project. If you need to
 
 ## Who to @ in a code review?
 I would suggest you always [@hetobias](https://github.com/hetobias) for code review, he is responsible for keeping the documentations up-to-date.
-[@khelif96](https://github.com/khelif96) and [@3ayushyamitabh](https://github.com/ayushyamitabh) can help you improve your code quality.
+[@khelif96](https://github.com/khelif96) and [@ayushyamitabh](https://github.com/ayushyamitabh) can help you improve your code quality.
 [@LiuYuHao](https://github.com/LiuYuHao) can give you suggestion on performing testing.
 
 # Preparing your code for review
