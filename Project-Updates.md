@@ -1,3 +1,10 @@
+### December 1, 2018
+[Backup Server](https://github.com/CSC59939/Rails/pull/96)  
+[Documentation](https://github.com/CSC59939/Rails/pull/96)  
+* Implemented a backup server in [GCP](https://cloud.google.com/)
+* Backups the database every hour in json file.
+
+
 ### November 30, 2018
 [JoinClass Page Test](https://github.com/CSC59939/Rails/pull/94)  
 [Documentation](https://github.com/CSC59939/Rails/tree/master/website/src/views/JoinClass)
