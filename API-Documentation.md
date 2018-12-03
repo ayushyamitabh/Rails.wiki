@@ -17,6 +17,8 @@ API's have been tested locally with the online database in Postman - [view our P
 13. [Get Event Detail](#get-event-details)
 14. [Edit Class](#edit-class)
 15. [Get Class Details](#get-class-details)
+16. [Add Message](#add-message)
+17. [Drop Class](#drop-class)
 
 ### Response Codes
 
@@ -384,3 +386,32 @@ Use this to get the overview data for a user when the user is logged in.
 	"classUid": "-LSW4JxPDBTsfzF5xf_D",
 	"uid": "1kgD5qD6GLXCbvY4aGvqckQEJe02"
 }
+```
+----
+### Add Message
+**API:** https://us-central1-rails-students.cloudfunctions.net/addmessage   
+**Expected Request:**
+```json
+{
+	"university": "CUNY City College",
+	"classUid": "-LRsKoLsK3AAh8ixYSQm",
+	"eventUid": "-LSfaf5N7jm0D1Qvg1aV",
+	"uid": "1kgD5qD6GLXCbvY4aGvqckQEJe02",
+	"name": "Student Name",
+	"email": "student@email.com",
+	"message": "second one here"
+}
+```
+----
+### Drop Class
+**API:** https://us-central1-rails-students.cloudfunctions.net/dropclass  
+**Expected Request:**
+```json
+{
+	"uid": "1kgD5qD6GLXCbvY4aGvqckQEJe02",
+	"university": "CUNY City College",
+	"classUid": "-LRsL_mQGzS51wzSPhHH",
+	"type": "requested",
+	"email": "student@email.com"
+}
+```
