@@ -42,7 +42,7 @@ componentDidMount() {
 - Service worker does not work in localhost neither via HTTP.
 - Only support chrome Version 70.0.3538.110 (Official Build) (64-bit).
 - If you want to test, you can create a new firebase,  copy our datebase to it, and deploy website to the new firebase.
-- OR YOU CAN DEPLOY TO CURRENT FIREBASE USING `firebase deploy`.
+- OR YOU CAN DEPLOY TO CURRENT FIREBASE USING `firebase deploy`. You will need to install workbox by `npm install workbox-cli --global`
 - Press F12 to see your data in local storage or swipe to offline mode.
 
 # What else?
