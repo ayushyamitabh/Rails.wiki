@@ -1,5 +1,5 @@
 ### December 4, 2018
-[service worker](https://github.com/CSC59939/Rails/pull/100)
+[service worker](https://github.com/CSC59939/Rails/pull/100)   
 [Documentation](https://github.com/CSC59939/Rails/wiki/How-to-handle-POST-responses%3F)
 * now you will be able to refresh our website even if offline
 * when offline, you can still make a request to server. The request will sent when you back online.
