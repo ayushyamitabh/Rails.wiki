@@ -177,7 +177,7 @@ The `uid` should be the user's UID, this is to make sure the user has proper pri
 ```json
 {
   "uid": "XCRZgzLysNOaI9pN8neyU5AQxiT2",
-  "universityName": "CUNY City College",
+  "university": "CUNY City College",
   "classData": {
     "name": "CSC 59939 (L)",
     "description": "Topics in Software Engineering",
