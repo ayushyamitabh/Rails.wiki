@@ -312,7 +312,8 @@ Use this to get the overview data for a user when the user is logged in.
 		"dueDate": "2018-12-06T23:37:04.888Z",
 		"postedDate": "2018-12-06T23:37:04.888Z",
 		"priority": 1,
-		"title": "Just testingggggg"
+		"title": "Just testingggggg",
+                "hasFile" : "false",
 	}
 }
 ```  
@@ -332,7 +333,8 @@ Use this to get the overview data for a user when the user is logged in.
             "dueDate" : "2018-12-06T23:37:04.888Z",
             "postedDate" : "2018-12-06T23:37:04.888Z",
             "priority" : 1,
-            "title" : "TESTING CHANGE"
+            "title" : "TESTING CHANGE",
+            "hasFile" : "false", // will have "fileUrl" property if true
 	}
 }
 ```  
@@ -411,7 +413,7 @@ Use this to get the overview data for a user when the user is logged in.
 	"uid": "1kgD5qD6GLXCbvY4aGvqckQEJe02",
 	"university": "CUNY City College",
 	"classUid": "-LRsL_mQGzS51wzSPhHH",
-	"type": "requested",
+	"type": "requested", // 'approved' or 'requested'
 	"email": "student@email.com"
 }
 ```
